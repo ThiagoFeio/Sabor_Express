@@ -7,8 +7,7 @@ restaurante_las.adicionar_avaliacao('Thiago',7)
 restaurante_las.adicionar_avaliacao('Daniel',8)
 restaurante_mex.adicionar_avaliacao('Alyen', 5)
 restaurante_mex.adicionar_avaliacao('Alyne', 6)
-Restaurante.alternar_estado(restaurante_mex)
-
+restaurante_mex.alternar_estado()
 
 
 def main():
